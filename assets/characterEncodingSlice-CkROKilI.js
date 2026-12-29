@@ -1,1 +1,0 @@
-import{n as e}from"./redux-toolkit.modern-aNH4dPVI.js";var t=e({name:`characterEncoding`,initialState:{},reducers:{selectTab(e,t){e.selectedTab=t.payload??void 0}}}),{selectTab:n}=t.actions,r=t.reducer;export{n,r as t};

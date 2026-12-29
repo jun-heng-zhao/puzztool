@@ -1,1 +1,0 @@
-import{n as e}from"./redux-toolkit.modern-aNH4dPVI.js";var t={homogeneous:!0,text:``},n=e({name:`autoConvert`,initialState:t,reducers:{clear(e){Object.assign(e,t)},setHomogeneous(e,t){e.homogeneous=t.payload},setText(e,t){e.text=t.payload}}}),{clear:r,setHomogeneous:i,setText:a}=n.actions,o=n.reducer;export{a as i,r as n,i as r,o as t};

@@ -1,1 +1,0 @@
-import"./rolldown-runtime-Bh1tDfsg.js";import{B as e,P as t,i as n,u as r}from"./Title-V86Ixvoj.js";import{t as i}from"./InputBase-D0rfqcjb.js";var a=t();e();var o=n((e,t)=>(0,a.jsx)(i,{component:`input`,ref:t,...r(`TextInput`,null,e),__staticSelector:`TextInput`}));o.classes=i.classes,o.displayName=`@mantine/core/TextInput`;export{o as t};

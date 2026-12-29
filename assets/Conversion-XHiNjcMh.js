@@ -1,1 +1,0 @@
-var e=function(e){return e[e.encrypt=0]=`encrypt`,e[e.decrypt=1]=`decrypt`,e}({});export{e as t};

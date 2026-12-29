@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Bh1tDfsg.js";import{B as t}from"./Title-V86Ixvoj.js";var n=e(t(),1);function r(){return(0,n.useCallback)(e=>{e&&e.focus()},[])}export{r as t};

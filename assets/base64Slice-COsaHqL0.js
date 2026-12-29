@@ -1,0 +1,1 @@
+import{n as e}from"./redux-toolkit.modern-aNH4dPVI.js";var t={text:``},n=e({name:`base64`,initialState:t,reducers:{clear(e){Object.assign(e,t)},setText(e,t){e.text=t.payload}}}),{clear:r,setText:i}=n.actions,a=n.reducer;export{r as n,i as r,a as t};

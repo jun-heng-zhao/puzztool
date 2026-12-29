@@ -1,1 +1,0 @@
-import{En as e,Yt as i,en as n,xn as r}from"./index-CtIJJlJF.js";import{t}from"./InputBase-D-fodpSv.js";var a=r();e();var o=i((e,i)=>{let r=n(`TextInput`,null,e);return a.jsx(t,{component:`input`,ref:i,...r,__staticSelector:`TextInput`})});o.classes=t.classes,o.displayName=`@mantine/core/TextInput`;export{o as t};

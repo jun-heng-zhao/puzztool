@@ -1,1 +1,0 @@
-import{En as e,On as t}from"./index-B-cUTxYN.js";var n=t(e(),1);function r(){return n.useCallback(e=>{e&&e.focus()},[])}export{r as t};

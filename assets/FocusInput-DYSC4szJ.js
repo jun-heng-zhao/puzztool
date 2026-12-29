@@ -1,0 +1,1 @@
+import{En as e,Mn as t}from"./index-POv1CJ_d.js";var n=t(e(),1);function r(){return n.useCallback(e=>{e&&e.focus()},[])}export{r as t};

@@ -1,0 +1,1 @@
+import{Qt as e,in as r,on as n}from"./index-POv1CJ_d.js";import{t}from"./InputBase-WT4VCmCW.js";var i=n(),a=e(e=>{let n=r([`Input`,`InputWrapper`,`TextInput`],null,e);return i.jsx(t,{component:`input`,...n,__staticSelector:`TextInput`})});a.classes=t.classes,a.displayName=`@mantine/core/TextInput`;export{a as t};

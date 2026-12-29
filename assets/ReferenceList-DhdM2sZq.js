@@ -1,0 +1,1 @@
+import{xn as e}from"./index-YDRTSdci.js";var t={list:`_list_t7ajt_1`},n=e(),r=e=>n.jsx(`div`,{className:t.list,children:e.children});export{r as t};
